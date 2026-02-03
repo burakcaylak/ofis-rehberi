@@ -1,0 +1,523 @@
+﻿@font-face {
+font-family: 'Futura LT W02 Book';
+src: url('/font/futura-pt-w02-book.woff2') format('woff2'),
+     url('/font/futura-pt-w02-book.woff') format('woff'),
+     url('/font/futura-pt-w02-book.ttf') format('truetype'),
+     url('/font/futura-pt-w02-book.otf') format('opentype'),
+     url('/font/futura-pt-w02-book.eot') format('embedded-opentype'),
+     url('/font/futura-pt-w02-book.svg#futura-pt-w02-book') format('svg');
+font-weight: 400;
+font-style: normal;
+font-display: swap;
+}
+
+/* Ofis Rehberi - Frontend Stilleri */
+/* Servis YÃ¶netimi eklentisi stillerine gÃ¶re */
+
+:root {
+	--servis-primary: #19468D;
+	--servis-primary-dark: #15376d;
+	--servis-primary-hover: #153a6e;
+	--servis-text: #111827;
+	--servis-muted: #6b7280;
+	--servis-border: #e3e7f4;
+	--servis-border-soft: #e6e8ef;
+	--servis-card-bg: #ffffff;
+	--servis-radius: 0.3rem;
+}
+
+/* Genel Wrapper */
+.ofis-rehberi-table-wrapper {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	box-sizing: border-box;
+	width: 100%;
+	overflow-x: visible;
+}
+
+/* Mobil kart gÃ¶rÃ¼nÃ¼mÃ¼ - Desktop'ta gizli */
+.ofis-rehberi-mobile-cards {
+	display: none;
+}
+
+.ofis-rehberi-table-wrapper * {
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Tablo Stilleri */
+.ofis-rehberi-front-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	background: var(--servis-card-bg);
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+	border-radius: var(--servis-radius);
+	overflow: hidden;
+	border: 1px solid var(--servis-border);
+	table-layout: fixed;
+}
+
+.ofis-rehberi-front-table th, 
+.ofis-rehberi-front-table td {
+	padding: 12px 15px;
+	text-align: left;
+	border-bottom: 1px solid var(--servis-border);
+	vertical-align: middle;
+}
+
+.ofis-rehberi-front-table td {
+	white-space: normal;
+	word-wrap: break-word;
+	word-break: break-word;
+	overflow-wrap: break-word;
+}
+
+.ofis-rehberi-front-table td input {
+	width: 100%;
+	min-width: 100px;
+	box-sizing: border-box;
+}
+
+.ofis-rehberi-front-table th {
+	background: var(--servis-primary);
+	color: #fff;
+	font-weight: 600;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-size: 14px;
+	border: none;
+}
+
+.ofis-rehberi-front-table td {
+	color: var(--servis-text);
+	font-size: 14px;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.ofis-rehberi-front-table tbody tr {
+	transition: background-color 0.3s ease;
+}
+
+.ofis-rehberi-front-table tbody tr:hover {
+	background: #f9f9f9;
+}
+
+/* DataTables Wrapper Stilleri */
+.dataTables_wrapper {
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+	overflow-x: visible;
+	overflow: visible;
+}
+
+.dataTables_wrapper .dataTable {
+	width: 100% !important;
+	max-width: 100% !important;
+	table-layout: fixed !important;
+}
+
+.dataTables_wrapper .dataTables_scroll {
+	overflow-x: visible !important;
+	overflow: visible !important;
+}
+
+.dataTables_wrapper .dataTables_scrollBody {
+	overflow-x: visible !important;
+	overflow: visible !important;
+}
+
+.dataTables_wrapper * {
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* DataTables Arama Kutusu Stilleri */
+.dataTables_wrapper .dataTables_filter {
+	float: right !important;
+	margin-bottom: 15px !important;
+	display: block !important;
+	visibility: visible !important;
+	z-index: 100;
+}
+
+.dataTables_wrapper .dataTables_filter label {
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-weight: 600;
+	color: var(--servis-text);
+	display: inline-block;
+	font-size: 14px;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+	padding: 10px 12px;
+	border: 1px solid var(--servis-border);
+	border-radius: var(--servis-radius);
+	width: 220px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+	outline: none;
+	transition: border-color 0.3s ease;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-size: 14px;
+	color: var(--servis-text);
+	background-color: var(--servis-card-bg);
+	box-sizing: border-box;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+	outline: none;
+	border-color: var(--servis-primary);
+	box-shadow: 0 0 0 3px rgba(25, 70, 141, 0.1);
+}
+
+.dataTables_wrapper .dataTables_filter input::placeholder {
+	color: var(--servis-muted);
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* DataTables BaÅŸlÄ±k Stilleri */
+.dataTable thead th {
+	background: var(--servis-primary) !important;
+	background-color: var(--servis-primary) !important;
+	color: #fff !important;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+	font-weight: 600 !important;
+	font-size: 14px !important;
+	border: none !important;
+	padding: 12px 15px !important;
+}
+
+.dataTable thead th.sorting,
+.dataTable thead th.sorting_asc,
+.dataTable thead th.sorting_desc {
+	background: var(--servis-primary) !important;
+	color: #fff !important;
+	cursor: pointer;
+}
+
+.dataTable thead th.sorting:hover,
+.dataTable thead th.sorting_asc:hover,
+.dataTable thead th.sorting_desc:hover {
+	background: var(--servis-primary-hover) !important;
+}
+
+.dataTable thead th.sorting:after,
+.dataTable thead th.sorting_asc:after,
+.dataTable thead th.sorting_desc:after {
+	opacity: 0.8;
+	color: #fff !important;
+}
+
+/* DataTables Tablo HÃ¼cre Stilleri */
+.dataTable tbody td {
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	color: var(--servis-text);
+	font-size: 14px;
+	padding: 12px 15px;
+	border-bottom: 1px solid var(--servis-border);
+	white-space: normal;
+	word-wrap: break-word;
+	word-break: break-word;
+	overflow-wrap: break-word;
+}
+
+.dataTable tbody tr {
+	transition: background-color 0.3s ease;
+}
+
+.dataTable tbody tr:hover {
+	background: #f9f9f9;
+}
+
+/* Fixed Header Stilleri */
+.dtfh-floatingparent.dtfh-floatingparenthead {
+	top: 30px !important;
+}
+
+.dtfh-floatingparent .dataTable thead th {
+	background: var(--servis-primary) !important;
+	color: #fff !important;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+	font-weight: 600 !important;
+}
+
+/* Kurumsal renk uygulamasÄ± - TÃ¼m baÅŸlÄ±klar iÃ§in */
+thead.bg-gradient-to-r.text-white,
+.ofis-rehberi-front-table thead,
+.ofis-rehberi-front-table thead th {
+	background: var(--servis-primary) !important;
+	background-color: var(--servis-primary) !important;
+	color: #fff !important;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+	font-weight: 600 !important;
+	border: none !important;
+}
+
+/* Arama BÃ¶lÃ¼mÃ¼ Stilleri - Servis YÃ¶netimi gibi */
+.servis-arama-bolumu {
+	background: var(--servis-card-bg);
+	padding: 20px;
+	border-radius: var(--servis-radius);
+	border: 1px solid var(--servis-border);
+	margin-bottom: 20px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.arama-alan {
+	display: flex;
+	flex-direction: column;
+}
+
+.arama-alan label {
+	font-weight: 600;
+	color: var(--servis-text);
+	margin-bottom: 6px;
+	font-size: 14px;
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.arama-alan input {
+	padding: 10px 12px;
+	border: 1px solid var(--servis-border);
+	border-radius: var(--servis-radius);
+	font-size: 14px;
+	width: 100%;
+	background: var(--servis-card-bg);
+	color: var(--servis-text);
+	font-family: 'Futura LT W02 Book', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	box-sizing: border-box;
+}
+
+.arama-alan input:focus {
+	outline: none;
+	border-color: var(--servis-primary);
+	box-shadow: 0 0 0 3px rgba(25, 70, 141, 0.1);
+}
+
+.arama-alan-full {
+	flex: 1;
+}
+
+/* Responsive dÃ¼zenlemeler - Tablet */
+@media (max-width: 1024px) {
+	.ofis-rehberi-table-wrapper {
+		padding: 15px;
+		max-width: 100%;
+	}
+
+	.servis-arama-bolumu {
+		padding: 15px;
+	}
+
+	.arama-alan input {
+		font-size: 14px;
+		padding: 10px 12px;
+	}
+
+	.ofis-rehberi-front-table th,
+	.ofis-rehberi-front-table td {
+		padding: 10px 12px;
+		font-size: 13px;
+	}
+
+	.dataTable thead th,
+	.dataTable tbody td {
+		padding: 10px 12px;
+		font-size: 13px;
+	}
+}
+
+/* Responsive dÃ¼zenlemeler - Mobil Tablet */
+@media (max-width: 768px) {
+	.ofis-rehberi-table-wrapper {
+		padding: 15px;
+		max-width: 100%;
+	}
+
+	.servis-arama-bolumu {
+		padding: 15px;
+		margin-bottom: 15px;
+	}
+
+	.arama-alan {
+		width: 100%;
+	}
+
+	.arama-alan label {
+		font-size: 13px;
+		margin-bottom: 8px;
+	}
+
+	.arama-alan input {
+		width: 100%;
+		font-size: 14px;
+		padding: 10px 12px;
+	}
+
+	.ofis-rehberi-front-table {
+		font-size: 13px;
+	}
+
+	.ofis-rehberi-front-table th,
+	.ofis-rehberi-front-table td {
+		padding: 10px 12px;
+		font-size: 13px;
+		line-height: 1.5;
+	}
+
+	.ofis-rehberi-front-table th {
+		font-size: 12px;
+		padding: 10px 8px;
+	}
+
+	.dataTables_wrapper {
+		overflow-x: visible;
+		overflow: visible;
+	}
+
+	.dataTables_wrapper .dataTables_filter {
+		float: none !important;
+		text-align: center !important;
+		margin-bottom: 15px !important;
+		width: 100%;
+	}
+
+	.dataTables_wrapper .dataTables_filter input {
+		width: 100%;
+		max-width: 100%;
+		padding: 10px 12px;
+		font-size: 14px;
+	}
+
+	.dataTable thead th,
+	.dataTable tbody td {
+		padding: 10px 12px;
+		font-size: 13px;
+		line-height: 1.5;
+	}
+
+	.dataTable thead th {
+		font-size: 12px;
+		padding: 10px 8px;
+	}
+}
+
+/* Responsive dÃ¼zenlemeler - Mobil */
+@media (max-width: 480px) {
+	.ofis-rehberi-table-wrapper {
+		padding: 10px;
+		max-width: 100%;
+	}
+
+	.servis-arama-bolumu {
+		padding: 12px;
+		margin-bottom: 12px;
+	}
+
+	.arama-alan label {
+		font-size: 12px;
+		margin-bottom: 6px;
+	}
+
+	.arama-alan input {
+		width: 100%;
+		font-size: 14px;
+		padding: 8px 10px;
+	}
+
+	/* Mobilde tablo yerine kart gÃ¶rÃ¼nÃ¼mÃ¼ */
+	.ofis-rehberi-front-table,
+	.dataTable {
+		display: none;
+	}
+
+		/* Mobilde tablo yerine kart gÃ¶rÃ¼nÃ¼mÃ¼ */
+	.ofis-rehberi-front-table,
+	.dataTable {
+		display: none;
+	}
+
+	/* Mobil kart gÃ¶rÃ¼nÃ¼mÃ¼ */
+	.ofis-rehberi-mobile-cards {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 12px;
+		margin-top: 15px;
+	}
+
+	.ofis-rehberi-mobile-card {
+		background: var(--servis-card-bg);
+		border: 1px solid var(--servis-border);
+		border-radius: var(--servis-radius);
+		padding: 15px;
+		box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+		transition: box-shadow 0.2s ease, transform 0.2s ease;
+	}
+
+	.ofis-rehberi-mobile-card:hover {
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+		transform: translateY(-1px);
+	}
+
+	.ofis-rehberi-mobile-card-item {
+		display: flex;
+		flex-direction: column;
+		margin-bottom: 12px;
+		padding-bottom: 12px;
+		border-bottom: 1px solid var(--servis-border);
+	}
+
+	.ofis-rehberi-mobile-card-item:last-child {
+		margin-bottom: 0;
+		padding-bottom: 0;
+		border-bottom: none;
+	}
+
+	.ofis-rehberi-mobile-card-label {
+		font-size: 11px;
+		font-weight: 600;
+		color: var(--servis-primary);
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+		margin-bottom: 6px;
+	}
+
+	.ofis-rehberi-mobile-card-value {
+		font-size: 14px;
+		color: var(--servis-text);
+		line-height: 1.5;
+		word-wrap: break-word;
+		word-break: break-word;
+	}
+
+	.dataTables_wrapper {
+		overflow-x: visible;
+		overflow: visible;
+	}
+
+	.dataTables_wrapper .dataTables_filter {
+		float: none !important;
+		text-align: center !important;
+		margin-bottom: 12px !important;
+		width: 100%;
+	}
+
+	.dataTables_wrapper .dataTables_filter label {
+		font-size: 12px;
+		display: block;
+		margin-bottom: 6px;
+	}
+
+	.dataTables_wrapper .dataTables_filter input {
+		width: 100%;
+		max-width: 100%;
+		padding: 8px 10px;
+		font-size: 14px;
+	}
+}
+
+

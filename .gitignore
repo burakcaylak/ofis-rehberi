@@ -1,0 +1,17 @@
+# Composer
+/vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+*.log
+
+# NPM (ileride kullanılırsa)
+node_modules/
